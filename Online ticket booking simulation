@@ -1,0 +1,18 @@
+try:
+    seat_available = 50
+    ticket_no = int(input("Enter Number of Seats to be Booked :"))
+
+    if ticket_no <= 0:
+        raise ValueError("invalid, Try Again ")
+
+    if ticket_no > seat_available:
+        raise ValueError("insufficient seats")
+
+    seat_available -= ticket_no
+
+    print("BOOKING IS SUCCESSFUL")
+    print("THANK YOU")
+    print("BALANCE SEATS AVAILABLE: ", seat_available)
+
+except ValueError as e:
+    print("Error", e)
